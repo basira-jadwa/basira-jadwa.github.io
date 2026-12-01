@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>بصيرة لدراسات الجدوى | دراسة جدوى مشروعك، بعين بنك</title>
+<meta name="description" content="دراسات جدوى للمشاريع الصغيرة والمتوسطة بخبرة ائتمان مشاريع في القطاع المصرفي. دراسة مبدئية، متكاملة، أو دراسة تمويل للبنوك وجهات التمويل.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:'Cairo', Tahoma, sans-serif; color:#1a2433; background:#f7f8fa; line-height:1.8; }
+  .container { max-width:1100px; margin:0 auto; padding:0 20px; }
+
+  /* Hero */
+  header { background:linear-gradient(135deg,#0d2b45 0%,#14456e 60%,#1a5a8a 100%); color:#fff; padding:70px 0 90px; text-align:center; position:relative; overflow:hidden; }
+  header::after { content:""; position:absolute; inset:auto -10% -60% -10%; height:400px; background:radial-gradient(ellipse at center, rgba(212,175,55,.18), transparent 70%); }
+  .brand { font-size:1.5rem; font-weight:800; color:#d4af37; margin-bottom:28px; letter-spacing:.5px; }
+  .brand span { color:#fff; font-weight:600; }
+  header h1 { font-size:2.6rem; font-weight:900; margin-bottom:16px; }
+  header p.sub { font-size:1.15rem; max-width:640px; margin:0 auto 34px; color:#d9e4ef; }
+  .btn-wa { display:inline-flex; align-items:center; gap:10px; background:#25d366; color:#fff; font-weight:800; font-size:1.15rem; padding:14px 38px; border-radius:50px; text-decoration:none; box-shadow:0 8px 24px rgba(37,211,102,.35); transition:transform .15s; }
+  .btn-wa:hover { transform:translateY(-2px); }
+  .btn-wa svg { width:24px; height:24px; fill:#fff; }
+
+  section { padding:64px 0; }
+  h2 { text-align:center; font-size:2rem; font-weight:800; color:#0d2b45; margin-bottom:12px; }
+  .sec-sub { text-align:center; color:#5b6b7f; max-width:620px; margin:0 auto 44px; }
+
+  /* Why */
+  .why-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:22px; }
+  .why-card { background:#fff; border-radius:16px; padding:28px 24px; box-shadow:0 4px 18px rgba(13,43,69,.07); border-top:4px solid #d4af37; }
+  .why-card .ico { font-size:1.9rem; margin-bottom:10px; }
+  .why-card h3 { font-size:1.15rem; font-weight:800; color:#0d2b45; margin-bottom:8px; }
+  .why-card p { color:#5b6b7f; font-size:.97rem; }
+
+  /* Packages */
+  .packages { background:#eef3f8; }
+  .pkg-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(270px,1fr)); gap:24px; align-items:stretch; }
+  .pkg { background:#fff; border-radius:18px; padding:34px 26px; box-shadow:0 6px 22px rgba(13,43,69,.08); display:flex; flex-direction:column; position:relative; }
+  .pkg.featured { border:2px solid #d4af37; }
+  .pkg .badge { position:absolute; top:-14px; right:50%; transform:translateX(50%); background:#d4af37; color:#0d2b45; font-weight:800; font-size:.8rem; padding:4px 16px; border-radius:30px; white-space:nowrap; }
+  .pkg h3 { font-size:1.3rem; font-weight:800; color:#0d2b45; text-align:center; }
+  .pkg .price { text-align:center; font-size:2.1rem; font-weight:900; color:#14456e; margin:10px 0 4px; }
+  .pkg .price small { font-size:1rem; font-weight:600; color:#5b6b7f; }
+  .pkg .for { text-align:center; color:#8a97a8; font-size:.9rem; margin-bottom:18px; }
+  .pkg ul { list-style:none; margin-bottom:22px; flex:1; }
+  .pkg ul li { padding:7px 0; border-bottom:1px dashed #e3e9f0; color:#3c4b5e; font-size:.96rem; }
+  .pkg ul li::before { content:"✓ "; color:#25a35a; font-weight:800; }
+  .pkg .delivery { text-align:center; font-size:.88rem; color:#8a97a8; margin-bottom:16px; }
+  .pkg .btn { display:block; text-align:center; background:#0d2b45; color:#fff; text-decoration:none; font-weight:700; padding:12px; border-radius:12px; }
+  .pkg.featured .btn { background:#d4af37; color:#0d2b45; }
+
+  /* Steps */
+  .steps { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:20px; }
+  .step { text-align:center; padding:10px; }
+  .step .num { width:56px; height:56px; margin:0 auto 14px; border-radius:50%; background:#0d2b45; color:#d4af37; font-size:1.4rem; font-weight:900; display:flex; align-items:center; justify-content:center; }
+  .step p { color:#3c4b5e; font-weight:600; }
+
+  /* FAQ */
+  .faq { background:#eef3f8; }
+  details { background:#fff; border-radius:12px; margin-bottom:14px; padding:18px 22px; box-shadow:0 3px 12px rgba(13,43,69,.05); }
+  summary { font-weight:700; color:#0d2b45; cursor:pointer; font-size:1.05rem; }
+  details p { margin-top:10px; color:#5b6b7f; }
+
+  /* CTA + footer */
+  .cta { text-align:center; background:#0d2b45; color:#fff; }
+  .cta h2 { color:#fff; }
+  .cta p { color:#d9e4ef; margin-bottom:26px; }
+  footer { background:#081c2e; color:#8fa5b8; text-align:center; padding:26px 0; font-size:.92rem; }
+  footer b { color:#d4af37; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <div class="brand">بصيرة <span>لدراسات الجدوى</span></div>
+    <h1>دراسة جدوى مشروعك، بعين بنك</h1>
+    <p class="sub">خبرة ائتمان مشاريع في القطاع المصرفي. بنكتب لك دراسة جدوى واقعية، سواء لسه بتفكر في المشروع أو محتاج تمويل.</p>
+    <a class="btn-wa" href="https://wa.me/201099550155" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24"><path d="M12 .5C5.7.5.6 5.6.6 11.9c0 2 .5 4 1.5 5.7L.5 23.5l6-1.6c1.7.9 3.5 1.4 5.5 1.4 6.3 0 11.4-5.1 11.4-11.4S18.3.5 12 .5zm0 20.9c-1.7 0-3.4-.5-4.8-1.3l-.4-.2-3.6.9 1-3.5-.2-.4c-1-1.5-1.5-3.2-1.5-5 0-5.2 4.3-9.5 9.6-9.5s9.6 4.3 9.6 9.5-4.3 9.5-9.7 9.5zm5.3-7.1c-.3-.1-1.7-.8-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.5-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.6c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3z"/></svg>
+      اطلب دراستك على واتساب
+    </a>
+  </div>
+</header>
+
+<section id="why">
+  <div class="container">
+    <h2>ليه بصيرة؟</h2>
+    <p class="sec-sub">مش قوالب جاهزة ولا أرقام من الهواء. دراسة مكتوبة بإيد واحد فاهم البنوك بتفكر إزاي.</p>
+    <div class="why-grid">
+      <div class="why-card"><div class="ico"><svg width="34" height="34" viewBox="0 0 24 24" fill="#0d2b45"><path d="M12 2 1 7v2h22V7L12 2zm-7 9H3v8h2v-8zm4 0H7v8h2v-8zm4 0h-2v8h2v-8zm4 0h-2v8h2v-8zm4 0h-2v8h2v-8zM1 21v2h22v-2H1z"/></svg></div><h3>خبرة بنكية حقيقية</h3><p>شغال في ائتمان المشاريع الصغيرة والمتوسطة بالقطاع المصرفي، فعارف جهات التمويل بتدور على إيه في الدراسة.</p></div>
+      <div class="why-card"><div class="ico"><svg width="34" height="34" viewBox="0 0 24 24" fill="#0d2b45"><path d="M3 3v18h18v-2H5V3H3zm4 12h3v-5H7v5zm5 0h3V8h-3v7zm5 0h3V4h-3v11z"/></svg></div><h3>أرقام من السوق المصري</h3><p>تكاليف وإيرادات واقعية مبنية على السوق المحلي، مش أرقام نظرية مستوردة.</p></div>
+      <div class="why-card"><div class="ico"><svg width="34" height="34" viewBox="0 0 24 24" fill="#0d2b45"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16zm1-13h-2v6l5 3 1-1.7-4-2.3V7z"/></svg></div><h3>سعر وميعاد واضحين</h3><p>بتعرف السعر ومدة التسليم قبل ما نبدأ، من غير مفاجآت.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="packages" class="packages">
+  <div class="container">
+    <h2>الباقات والأسعار</h2>
+    <p class="sec-sub">اختار اللي يناسب مرحلتك. الدفع إنستاباي: 50% عربون والباقي عند التسليم، ومع كل باقة تعديل واحد مجاني.</p>
+    <div class="pkg-grid">
+      <div class="pkg">
+        <h3>دراسة مبدئية</h3>
+        <div class="price">1,500 <small>ج.م</small></div>
+        <div class="for">للي لسه بيقرر: أكمل ولا لأ؟</div>
+        <ul>
+          <li>تقدير تكاليف التأسيس</li>
+          <li>الإيرادات المتوقعة</li>
+          <li>نقطة التعادل</li>
+          <li>توصية واضحة: كمّل أو غيّر أو اصرف النظر</li>
+        </ul>
+        <div class="delivery">التسليم خلال أسبوع</div>
+        <a class="btn" href="https://wa.me/201099550155?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%85%D8%A8%D8%AF%D8%A6%D9%8A%D8%A9" target="_blank" rel="noopener">اطلب الباقة</a>
+      </div>
+      <div class="pkg featured">
+        <div class="badge">الأكثر طلباً</div>
+        <h3>دراسة متكاملة</h3>
+        <div class="price">3,500 <small>ج.م</small></div>
+        <div class="for">للي قرر يبدأ وعايز خطة واضحة</div>
+        <ul>
+          <li>دراسة سوق: الطلب والمنافسين والأسعار</li>
+          <li>دراسة فنية: التجهيزات والتشغيل</li>
+          <li>قوائم مالية لأول 3 سنين</li>
+          <li>سيناريوهات (متشائم / واقعي / متفائل)</li>
+          <li>تحليل المخاطر</li>
+        </ul>
+        <div class="delivery">التسليم خلال 10 أيام</div>
+        <a class="btn" href="https://wa.me/201099550155?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84%D8%A9" target="_blank" rel="noopener">اطلب الباقة</a>
+      </div>
+      <div class="pkg">
+        <h3>دراسة تمويل</h3>
+        <div class="price">6,500 <small>ج.م</small></div>
+        <div class="for">للي محتاج قرض أو تمويل من جهة</div>
+        <ul>
+          <li>دراسة تفصيلية بشكل ملفات التمويل</li>
+          <li>مناسبة للبنوك وجهات التمويل</li>
+          <li>كل المؤشرات اللي بتتطلب في ملف الائتمان</li>
+          <li>مؤشرات مالية متقدمة (فترة الاسترداد والعائد)</li>
+        </ul>
+        <div class="delivery">التسليم خلال أسبوعين</div>
+        <a class="btn" href="https://wa.me/201099550155?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D8%AA%D9%85%D9%88%D9%8A%D9%84" target="_blank" rel="noopener">اطلب الباقة</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="container">
+    <h2>إزاي بنشتغل؟</h2>
+    <p class="sec-sub">4 خطوات من الفكرة للدراسة.</p>
+    <div class="steps">
+      <div class="step"><div class="num">1</div><p>تبعت فكرة مشروعك على واتساب</p></div>
+      <div class="step"><div class="num">2</div><p>نتكلم ونحدد الباقة المناسبة</p></div>
+      <div class="step"><div class="num">3</div><p>عربون 50% على إنستاباي</p></div>
+      <div class="step"><div class="num">4</div><p>تستلم الدراسة PDF في الميعاد + تعديل مجاني</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="faq">
+  <div class="container">
+    <h2>أسئلة شائعة</h2>
+    <p class="sec-sub"></p>
+    <details open><summary>الدراسة بتتسلم في قد إيه؟</summary><p>من أسبوع لأسبوعين حسب الباقة: المبدئية أسبوع، المتكاملة 10 أيام، ودراسة التمويل أسبوعين.</p></details>
+    <details><summary>الدفع إزاي؟</summary><p>عن طريق إنستاباي: 50% عربون قبل البدء، والباقي عند التسليم.</p></details>
+    <details><summary>لو عايز أعدل حاجة في الدراسة؟</summary><p>مع كل باقة تعديل واحد مجاني جوا نطاق الباقة.</p></details>
+    <details><summary>الدراسة تنفع للتقديم على تمويل؟</summary><p>باقة دراسة التمويل مصممة بالظبط لكده: بشكل ملفات التمويل اللي البنوك وجهات التمويل بتطلبه.</p></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="container">
+    <h2>جاهز تعرف مشروعك هيكسب ولا لأ؟</h2>
+    <p>ابعتلنا فكرتك على واتساب وهنرد عليك بأقرب وقت.</p>
+    <a class="btn-wa" href="https://wa.me/201099550155" target="_blank" rel="noopener">كلمنا على واتساب</a>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <b>بصيرة لدراسات الجدوى</b> — واتساب: 01099550155
+  </div>
+</footer>
+
+</body>
+</html>
